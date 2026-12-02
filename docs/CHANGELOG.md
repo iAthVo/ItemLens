@@ -9,6 +9,19 @@ Dos números de versión (D-48):
 Desde 12.1.0.1 cada entrada lleva las dos: `[pública] · build interna`. Las anteriores solo
 tienen la build interna.
 
+## [12.1.7.1] · build 15.1.0 — 2026-12-02
+
+**Y** (configuración): primera versión para el **parche 12.1.7**. 297 pruebas.
+
+### Cambiado
+- **Interfaz `120107`**: versión para el parche 12.1.7 (build 12.1.7.71240 del juego).
+- **Datos de AllTheThings 5.4.20** (antes 5.4.17):
+  - **23 objetos más** con su origen; 1 ya no lo tiene.
+  - 646 objetos con su origen corregido, casi todo coordenadas y zonas.
+  - Vendedores (909), tokens (1,323) y canjes (29,976): sin cambios.
+- Logros: los datos regenerados con AllTheThings 5.4.20 quedaron iguales.
+- README y CREDITS actualizados con la versión del juego y la de AllTheThings.
+
 ## [12.1.5.2] · build 15.0.0 — 2026-11-02
 
 **X** (cambio grande): nueva pestaña **Logros** (D-56) y **búsqueda en todo ItemLens** (D-57). 231 pruebas.
