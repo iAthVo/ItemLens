@@ -906,7 +906,8 @@ do
 		"Ravenholdt: misión 8249 con Caja de trastos pesada (16885)")
 	-- Cliente simulado: categorías y logros
 	local CATS = { [201] = { "Reputación", -1 }, [95] = { "JcJ", -1 }, [97] = { "Exploración", -1 }, [96] = { "Misiones", -1 },
-		[81] = { "Proezas de fuerza", -1 }, [15273] = { "Reputación", 81 }, [15234] = { "Legado", -1 }, [15279] = { "JcJ", 15234 } }
+		[81] = { "Proezas de fuerza", -1 }, [15273] = { "Reputación", 81 }, [15234] = { "Legado", -1 }, [15279] = { "JcJ", 15234 },
+		[15625] = { "Relatos", -1 }, [15627] = { "Jefes", 15625 } }
 	local ACHS = {
 		[201] = { { 1010, "Vanguardia", 20, true, 1, 2, 14, "desc", 0x20000, 11 } },
 		[95] = { { 5000, "Batalla", 10, false } },
@@ -914,10 +915,11 @@ do
 		[96] = { { 41, "Maestro cultural de Rasganorte", 10, false }, { 888, "Misión suelta", 10, false } },
 		[15273] = { { 2336, "Demente supereminente", 0, false } },
 		[15279] = { { 4444, "JcJ viejo", 10, false } },
+		[15627] = { { 63729, "El gigante del Bosque de Cardoverde", 0, false } },
 	}
 	local byID = {}
 	for cat, list in pairs(ACHS) do for _, a in ipairs(list) do byID[a[1]] = { cat = cat, a = a } end end
-	GetCategoryList = function() return { 201, 95, 97, 96, 15273, 15279 } end
+	GetCategoryList = function() return { 201, 95, 97, 96, 15273, 15279, 15627 } end
 	GetCategoryInfo = function(c) local x = CATS[c]; return x and x[1], x and x[2] end
 	GetCategoryNumAchievements = function(c) return #(ACHS[c] or {}) end
 	GetAchievementCategory = function(id) return byID[id] and byID[id].cat end
@@ -964,6 +966,10 @@ do
 	check(IL.ACH.expCat[15553] == 12 and x2336 and top(keys78.a2336).id == "x" .. x2336,
 		"D-78: cada logro va en el bloque de su expansión (Exploración › Midnight = 12)")
 	check(A:Expansion("a1010") ~= nil or top(keys78.a1010).id == "x0", "D-78: sin expansión conocida → 'Sin expansión'")
+	-- D-87: Relatos (raíz nueva del 12.1.7) es una sección de Midnight dividida por subcategoría
+	local tale = keys78.a63729
+	check(tale and tale.id == "x12:15625:15627" and tale.text == "Jefes" and byId78["x12:15625"].text == "Relatos",
+		"D-87: Relatos › Jefes dentro de Midnight")
 	check(A:IsFeat("a2336") and not A:IsFeat("a1010"), "D-70: IsFeat distingue proezas")
 	local cr = A:Criteria("a1010")
 	check(cr[1].faction == 1106 and cr[1].note:find("Reverenciado 9,000/21,000", 1, true) or cr[1].note:find("Reverenciado 9000/21000", 1, true),
@@ -1161,6 +1167,25 @@ do
 	-- critText con el texto del criterio que muestra el juego en inglés
 	check(EN.critText[62185] and not EN.critText[62185]["Canción de Elrendar"] and count(EN.critText[62185]) == count(MX.critText[62185]),
 		"D-86: Inspiración artística trae sus criterios por texto en inglés")
+	-- D-88: Relatos del 12.1.7 desde el LogrosDoc
+	local function first(G, id) local s = G.ach[id] and G.ach[id][1]; return type(s) == "table" and s[1] or s end
+	check(first(MX, 63729) and first(MX, 63735) == first(MX, 63729) and first(EN, 63735) == first(EN, 63729),
+		"D-88: Heroico: El gigante del Bosque de Cardoverde toma la guía de la versión normal")
+	check((first(MX, 64465) or ""):find("Piedra de hogar", 1, true) and (first(EN, 64465) or ""):find("Hearthstone", 1, true),
+		"D-88: El relato completo (64465, cuervo viajero) tiene su guía aunque el nombre se repite")
+	local notes = 0
+	for _, G in ipairs({ MX, EN }) do
+		for _, steps in pairs(G.ach) do
+			for _, s in ipairs(steps) do
+				local low = (type(s) == "table" and s[1] or s):lower()
+				for _, w in ipairs({ "talepuzzle", "me quedo con", "según la api", "traducción mía" }) do
+					if low:find(w, 1, true) then notes = notes + 1 end
+				end
+				if low:find("%(ver %d") or low:find("%(see %d") or low:find("%(sección %d") then notes = notes + 1 end
+			end
+		end
+	end
+	check(notes == 0, "D-88: sin notas de la investigación del LogrosDoc (" .. notes .. ")")
 end
 
 -- D-76: guías generadas del LogrosDoc (Data/iLs_Guides.lua)

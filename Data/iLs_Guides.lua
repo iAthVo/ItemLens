@@ -10,7 +10,13 @@ IL.GUIDES = {
 	ach = {
 		[41287] = { -- Aguja Brisaveloz
 			{ "Aguja Brisaveloz · Bosque Canción Eterna · 81 · Brasalba · Dúo olvidado (Kalis y Latch) · Comandante Kroluk · El corazón inquieto", 2395, 35.5, 78.8 },
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+			"El Frontal de la Muerte",
+			"Sugerencia: la del 12 es la alcanzable para la mayoría; tima las 8 en +12 y te dan la proeza.",
+		},
+		[41288] = { -- Heroico: Aguja Brisaveloz
+			{ "Aguja Brisaveloz · Bosque Canción Eterna · 81 · Brasalba · Dúo olvidado (Kalis y Latch) · Comandante Kroluk · El corazón inquieto", 2395, 35.5, 78.8 },
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 			"El Frontal de la Muerte",
 			"Sugerencia: la del 12 es la alcanzable para la mayoría; tima las 8 en +12 y te dan la proeza.",
 		},
@@ -22,7 +28,7 @@ IL.GUIDES = {
 			"Series: Eh'ta tierra era nuestra · Donde la guerra duerme · El camino de lo' hash'ey · Lo' amani nunca mueren. Recompensa: apariencias amani para el trol Lanza Negra.",
 		},
 		[41804] = { -- No pueden simplemente ir a Harandar
-			"Series: De cuevas y cunas · Aparición · El llamado de la diosa. Terminar la campaña de Harandar también desbloquea la raza haranir (ver 8).",
+			"Series: De cuevas y cunas · Aparición · El llamado de la diosa. Terminar la campaña de Harandar también desbloquea la raza haranir.",
 		},
 		[41805] = { -- Viaje de Arator
 			"Series: El camino de la Luz · Lamentos del pasado. Empieza en la Fuente del Sol con Alonsus Faol y Arator, recorre lugares de la Luz por los Reinos del Este y termina en la Arcantina (te dan la Llave personal de la Arcantina).",
@@ -32,7 +38,11 @@ IL.GUIDES = {
 		},
 		[41960] = { -- El Frontal de la Muerte
 			{ "El Frontal de la Muerte · Lunargenta (Hilera del Asesinato) · 83 · Kystia Corazón de Maná · Zaen Filopena · Xathuux, el Aniquilador · Lithiel Furicienta", 2393, 57.0, 61.0 },
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+		},
+		[41961] = { -- Heroico: El Frontal de la Muerte
+			{ "El Frontal de la Muerte · Lunargenta (Hilera del Asesinato) · 83 · Kystia Corazón de Maná · Zaen Filopena · Xathuux, el Aniquilador · Lithiel Furicienta", 2393, 57.0, 61.0 },
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 		},
 		[42045] = { -- Midnight
 			"Necesitas nivel 78 para empezar la introducción. Son 17 capítulos; con la campaña llegas casi a nivel 90 (después, misiones de mundo).",
@@ -244,7 +254,13 @@ IL.GUIDES = {
 		},
 		[61212] = { -- Bancal del Magister
 			"Bancal del Magister · Isla de Quel'Danas 63.00 15.00 · 90 · Arcanotron Custos · Seranel Tajosol · Gemellus · Degentrius",
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+			"Guarida de Nalorakk",
+			"Sugerencia: la del 12 es la alcanzable para la mayoría; tima las 8 en +12 y te dan la proeza.",
+		},
+		[61213] = { -- Heroico: Bancal del Magister
+			"Bancal del Magister · Isla de Quel'Danas 63.00 15.00 · 90 · Arcanotron Custos · Seranel Tajosol · Gemellus · Degentrius",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 			"Guarida de Nalorakk",
 			"Sugerencia: la del 12 es la alcanzable para la mayoría; tima las 8 en +12 y te dan la proeza.",
 		},
@@ -513,7 +529,11 @@ IL.GUIDES = {
 		},
 		[61508] = { -- Arena Rajavacío
 			{ "Arena Rajavacío · Alto del Asesino (Tormenta del Vacío) · 90 · Taz'Rah · Atroxus · Carbonus", 2444, 53.7, 34.0 },
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+		},
+		[61509] = { -- Heroico: Arena Rajavacío
+			{ "Arena Rajavacío · Alto del Asesino (Tormenta del Vacío) · 90 · Taz'Rah · Atroxus · Carbonus", 2444, 53.7, 34.0 },
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 		},
 		[61520] = { -- Explora Harandar
 			"Descubre: Har'kuai · El Cubil de Ecos · Aldea Fungara · Valle de las Brumas · Pantano de los Pesares · Har'alnor · Enramada Floreciente · Har'mara · Har'athir · El Cubil · El Foso del Rencor · La Floración Enceguecedora · La Falla de Aln.",
@@ -560,23 +580,43 @@ IL.GUIDES = {
 		},
 		[61638] = { -- Guarida de Nalorakk
 			{ "Guarida de Nalorakk · Zul'Aman, suroeste · 88 · El Acaparador de Tesoros · Centinela del invierno · Nalorakk", 2437, 31.0, 84.0 },
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 		},
 		[61639] = { -- Cavernas de Maisara
 			{ "Cavernas de Maisara · Zul'Aman · 88 · Muro'jin y Nekraxx · Vordaza · Rak'tul · Rak'tul, Receptáculo de almas", 2437, 43.9, 39.7 },
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 			"Arena Rajavacío",
 			"Sugerencia: la del 12 es la alcanzable para la mayoría; tima las 8 en +12 y te dan la proeza.",
 		},
 		[61640] = { -- Punto del Nexo Xenas
 			{ "Punto del Nexo Xenas · Tormenta del Vacío · 90 · Nucliartífice principal Kasreth · Guardanúcleos Nysarra · Lothraxion", 2405, 64.75, 61.75 },
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 			"El Valle Enceguecedor",
 			"Sugerencia: la del 12 es la alcanzable para la mayoría; tima las 8 en +12 y te dan la proeza.",
 		},
 		[61641] = { -- El Valle Enceguecedor
 			{ "El Valle Enceguecedor · Harandar, suroeste · 88 · Trinidad Broteluz · Ikuzz, el cazador de luz · Celador de la luz Ruia · Ziekket", 2413, 26.8, 78.0 },
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+		},
+		[61642] = { -- Heroico: Guarida de Nalorakk
+			{ "Guarida de Nalorakk · Zul'Aman, suroeste · 88 · El Acaparador de Tesoros · Centinela del invierno · Nalorakk", 2437, 31.0, 84.0 },
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+		},
+		[61644] = { -- Heroico: Cavernas de Maisara
+			{ "Cavernas de Maisara · Zul'Aman · 88 · Muro'jin y Nekraxx · Vordaza · Rak'tul · Rak'tul, Receptáculo de almas", 2437, 43.9, 39.7 },
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+			"Arena Rajavacío",
+			"Sugerencia: la del 12 es la alcanzable para la mayoría; tima las 8 en +12 y te dan la proeza.",
+		},
+		[61646] = { -- Heroico: Punto del Nexo Xenas
+			{ "Punto del Nexo Xenas · Tormenta del Vacío · 90 · Nucliartífice principal Kasreth · Guardanúcleos Nysarra · Lothraxion", 2405, 64.75, 61.75 },
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+			"El Valle Enceguecedor",
+			"Sugerencia: la del 12 es la alcanzable para la mayoría; tima las 8 en +12 y te dan la proeza.",
+		},
+		[61648] = { -- Heroico: El Valle Enceguecedor
+			{ "El Valle Enceguecedor · Harandar, suroeste · 88 · Trinidad Broteluz · Ikuzz, el cazador de luz · Celador de la luz Ruia · Ziekket", 2413, 26.8, 78.0 },
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 		},
 		[61706] = { -- Heraldo de la diosa
 			"Obtener el Eco de Aln'sharan (ver abajo)",
@@ -887,7 +927,8 @@ IL.GUIDES = {
 			"Antes de cada ronda abre el logro y escoge 3 tragos que no tengas.",
 			"Habla con los PNJ antes de ir con Razia: el trago de Heron solo aparece en Razia después de hablar con Heron.",
 			"Los encargos especiales se desbloquean al hacer 3 misiones de mundo de la zona.",
-			"(por confirmar) En banda probablemente no cuenta (casi ninguna misión de mundo cuenta en banda desde BfA); hazla solo o en grupo de 5.",
+			"Confirmado en juego: mata los 10 murciélagos en grupo, después cambia a banda para probar las 12 bebidas, y al final vuelve a grupo para completar la misión.",
+			"En banda el contador de la misión deja de actualizarse, pero los criterios del logro sí se siguen marcando. Por eso, en logros así, las acciones (hablar con los PNJ, usar objetos) se hacen en banda y el progreso cuenta igual.",
 			"(por confirmar) Por confirmar: si cuentan los 3 tragos que pruebas o solo el que eliges, y los nombres en español de los PNJ.",
 		},
 		[62188] = { -- Un asunto de raíz
@@ -966,7 +1007,10 @@ IL.GUIDES = {
 			"Defender la Fuente del Sol durante el evento previo (recompensas promocionales)",
 		},
 		[62282] = { -- Altar de Colmillos
-			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación (ver 4).",
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
+		},
+		[62283] = { -- Heroico: Altar de Colmillos
+			"Sugerencias: matar al jefe final en mítico cuenta también para heroico y normal (\"o superior\"), y la piedra angular cuenta como mítico. Ojo: la rotación de la temporada aplica a heroico y mítico: los calabozos que no están en la temporada actual solo se pueden hacer en normal hasta que vuelvan a la rotación.",
 		},
 		[62288] = { -- Bosque Canción Eterna: Las cumbres más altas
 			"Decoración: Cuadro \"Farol de Canción Eterna\"",
@@ -1466,6 +1510,9 @@ IL.GUIDES = {
 			{ "Otro punto: A mano", 2509, 42.8, 68.6 },
 			{ "Otro punto: A mano", 2509, 43.2, 61.8 },
 		},
+		[63604] = { -- Cronoleyenda: Tyr
+			"Las 5 partes de la historia de Tyr · Origen de la Mano de plata",
+		},
 		[63605] = { -- Buscador de recuerdos, Punto del Fundador
 			"Los 60 de Punto del Fundador",
 		},
@@ -1602,6 +1649,9 @@ IL.GUIDES = {
 		[63685] = { -- BlizzCon 2026
 			"Conectarte en la BlizzCon 2026 (tapete de decoración)",
 		},
+		[63691] = { -- Cronoleyenda: Thrall
+			"Las 5 partes de la historia de Thrall · Historia del primer Jefe de Guerra",
+		},
 		[63692] = { -- Kith'ix
 			"hay enemigos patrullando en el camino al portal; ve en grupo.",
 			"Matarlo en cualquier dificultad",
@@ -1614,6 +1664,18 @@ IL.GUIDES = {
 		},
 		[63699] = { -- Instructor mundial
 			"Ganar en la arena en 4 arenas: Arena de Nagrand, Ruinas de Lordaeron, Arena Tol'viron y Punta Garfio",
+		},
+		[63710] = { -- Cronoleyenda: Titanes
+			"Las 4 partes de la historia de los titanes · Una breve historia de los titanes",
+		},
+		[63712] = { -- Cronoleyenda: Jaina
+			"Las 3 partes de la historia de Jaina (por confirmar) · Tomo del mar",
+		},
+		[63713] = { -- Avance del Paso Horadado
+			"Termina la trama Avance del Paso Horadado (The Coreway Advance): es la campaña del parche, El regreso a Dornogal (por confirmar). 10 puntos. De cuenta.",
+			"Ayudas a Arator, Brinthe, Dagran Thaurissan II y Brann Barbabronce a descubrir cómo entrar al Paso Horadado dañado en Dornogal, para perseguir a Xal'atath.",
+			"Empieza en Lunargenta (por confirmar): la campaña te lleva de Lunargenta a Dornogal; busca el signo de campaña en el mapa.",
+			"El logro se da con la última misión: El núcleo del mundo revelado (por confirmar) (Worldcore Revealed).",
 		},
 		[63714] = { -- 22.º aniversario de WoW
 			"Conectarte durante el aniversario (por personaje)",
@@ -1654,6 +1716,156 @@ IL.GUIDES = {
 		[63728] = { -- Un poco más no hará daño
 			"50 tesoros extraviados",
 		},
+		[63729] = { -- El gigante del Bosque de Cardoverde
+			"Mobog · Cardoverde",
+		},
+		[63734] = { -- Veterano: El gigante del Bosque de Cardoverde
+			"Mobog · Cardoverde",
+		},
+		[63735] = { -- Heroico: El gigante del Bosque de Cardoverde
+			"Mobog · Cardoverde",
+		},
+		[63737] = { -- La bruja del bosque
+			"Abuelita Jardinera · Cardoverde",
+		},
+		[63738] = { -- Veterano: La bruja del bosque
+			"Abuelita Jardinera · Cardoverde",
+		},
+		[63741] = { -- Heroico: La bruja del bosque
+			"Abuelita Jardinera · Cardoverde",
+		},
+		[63743] = { -- La bruja de las fieras
+			"Ylska Colmillovil · Cardoverde",
+		},
+		[63744] = { -- Veterano: La bruja de las fieras
+			"Ylska Colmillovil · Cardoverde",
+		},
+		[63745] = { -- Heroico: La bruja de las fieras
+			"Ylska Colmillovil · Cardoverde",
+		},
+		[63748] = { -- El lord mariscal
+			"Konrad von Sonnesheim · Amparo Umbrío",
+		},
+		[63749] = { -- Veterano: El lord mariscal
+			"Konrad von Sonnesheim · Amparo Umbrío",
+		},
+		[63754] = { -- El obispo vampiro
+			"Alexandre Dozsenc · Amparo Umbrío",
+		},
+		[63755] = { -- Veterano: El obispo vampiro
+			"Alexandre Dozsenc · Amparo Umbrío",
+		},
+		[63758] = { -- Heroico: El obispo vampiro
+			"Alexandre Dozsenc · Amparo Umbrío",
+		},
+		[63760] = { -- La reina de las hadas
+			"Tilywth · Corte de la Noche",
+		},
+		[63761] = { -- Veterano: La reina de las hadas
+			"Tilywth · Corte de la Noche",
+		},
+		[63762] = { -- Heroico: La reina de las hadas
+			"Tilywth · Corte de la Noche",
+		},
+		[63764] = { -- El rey de la pesadilla
+			"Maernok · Corte de la Noche",
+		},
+		[63765] = { -- Veterano: El rey de la pesadilla
+			"Maernok · Corte de la Noche",
+		},
+		[63766] = { -- Heroico: El rey de la pesadilla
+			"Maernok · Corte de la Noche",
+		},
+		[63768] = { -- El tirano Hadal
+			"Zzyg'th · Estelagris",
+		},
+		[63769] = { -- Veterano: El tirano Hadal
+			"Zzyg'th · Estelagris",
+		},
+		[63770] = { -- Heroico: El tirano Hadal
+			"Zzyg'th · Estelagris",
+		},
+		[63772] = { -- El heraldo del más allá
+			"Chathoa · Estelagris",
+		},
+		[63773] = { -- Veterano: El heraldo del más allá
+			"Chathoa · Estelagris",
+		},
+		[63774] = { -- Heroico: El heraldo del más allá
+			"Chathoa · Estelagris",
+		},
+		[63776] = { -- El último enfrentamiento
+			"Veterano / Heroico: El último enfrentamiento: En veterano / heroico · Plata vinculada",
+			"El último enfrentamiento del destripador / ocultista / inquisidor: Superarlo con esa clase (cualquier dificultad) · Plata vinculada",
+			"Veterano: … (las 3 clases): Con esa clase en veterano · Plata vinculada",
+			"Cada título necesita su propia partida heroica con esa clase: no se comparte.",
+			"Las 3 clases en heroico también dan un objeto mítico.",
+		},
+		[63777] = { -- Veterano: El último enfrentamiento
+			"Veterano / Heroico: El último enfrentamiento: En veterano / heroico · Plata vinculada",
+			"El último enfrentamiento del destripador / ocultista / inquisidor: Superarlo con esa clase (cualquier dificultad) · Plata vinculada",
+			"Veterano: … (las 3 clases): Con esa clase en veterano · Plata vinculada",
+			"Cada título necesita su propia partida heroica con esa clase: no se comparte.",
+			"Las 3 clases en heroico también dan un objeto mítico.",
+		},
+		[63778] = { -- Heroico: El último enfrentamiento
+			"Veterano / Heroico: El último enfrentamiento: En veterano / heroico · Plata vinculada",
+			"El último enfrentamiento del destripador / ocultista / inquisidor: Superarlo con esa clase (cualquier dificultad) · Plata vinculada",
+			"Veterano: … (las 3 clases): Con esa clase en veterano · Plata vinculada",
+			"Cada título necesita su propia partida heroica con esa clase: no se comparte.",
+			"Las 3 clases en heroico también dan un objeto mítico.",
+		},
+		[63780] = { -- Heroico: El lord mariscal
+			"Konrad von Sonnesheim · Amparo Umbrío",
+		},
+		[63804] = { -- Heroico: El último enfrentamiento del destripador
+			"Con destripador en heroico · Título Cazador de monstruos",
+		},
+		[63808] = { -- Heroico: El último enfrentamiento del ocultista
+			"Con ocultista en heroico · Título del Camino serpenteante",
+		},
+		[63812] = { -- Heroico: El último enfrentamiento del inquisidor
+			"Con inquisidor en heroico · Título de la Llama Sagrada",
+		},
+		[63814] = { -- Moneda de viajero
+			"100,000 · Plata vinculada (pequeño)",
+		},
+		[63815] = { -- Bolso de viajero
+			"200,000 · Plata vinculada (pequeño)",
+		},
+		[63816] = { -- Alijo de viajero
+			"300,000 · Plata vinculada (mediano)",
+		},
+		[63817] = { -- Tesoro de viajero
+			"400,000 · Plata vinculada (mediano)",
+		},
+		[63818] = { -- Fortuna de viajero
+			"500,000 · Plata vinculada (grande)",
+		},
+		[63819] = { -- Un relato enigmático
+			"Cualquiera · 1 · Plata vinculada",
+		},
+		[63820] = { -- El relato del maestro de acertijos
+			"Los 4 anteriores · 24 · Plata vinculada (grande)",
+		},
+		[63821] = { -- El destripador y el escriba
+			"Escriba · Todas las mejoras del destripador · Plata vinculada (enorme)",
+		},
+		[63822] = { -- El ocultista y el escriba
+			"Escriba · Todas las del ocultista · Plata vinculada (enorme)",
+		},
+		[63823] = { -- El inquisidor y el escriba
+			"Escriba · Todas las del inquisidor · Plata vinculada (enorme)",
+		},
+		[63824] = { -- La historia del proveedor
+			"Proveedor · Mejorar al máximo tu armadura · Plata vinculada (enorme)",
+		},
+		[63825] = { -- La crónica de la arcanista
+			"Arcanista (pociones y frascos) · Todas las fórmulas · Plata vinculada (enorme)",
+		},
+		[63826] = { -- El capítulo de la anticuaria
+			"Anticuaria (bonificaciones pasivas) · Activar todas las reliquias · Plata vinculada (enorme)",
+		},
 		[63830] = { -- Hongo costoso
 			"Obtener el Zancudo fúngico portaesporas en Harandar",
 		},
@@ -1662,6 +1874,21 @@ IL.GUIDES = {
 		},
 		[64039] = { -- Célebre déjenmelo a mí: Kindo'jan
 			"Solo en nivel 11 antes del segundo reinicio · Título: Célebre vencedor del primer hash'ey",
+		},
+		[64135] = { -- Las historias del Bosque de Cardoverde
+			"11 historias · Plata vinculada (grande)",
+		},
+		[64136] = { -- La historia de Amparo Umbrío
+			"16 historias · Plata vinculada (grande)",
+		},
+		[64137] = { -- Los versos de la Corte de la Noche
+			"5 historias · Plata vinculada (grande)",
+		},
+		[64138] = { -- La historia de la expedición de Estelagris
+			"20 historias · Plata vinculada (grande)",
+		},
+		[64139] = { -- Historias para compartir
+			"Los 4 anteriores (52) · Título Oyente",
 		},
 		[64140] = { -- Vientos de fortuna particularmente misteriosa
 			"5 días de conexión en el evento de septiembre 2026 (500 bonos de comerciante)",
@@ -1674,6 +1901,100 @@ IL.GUIDES = {
 		},
 		[64162] = { -- Especialista de chocogotas de Drustvar
 			"Las 3 de un vecindario de Drustvar: Bayas embrujadas, pero deliciosas, Panales hechizados, Trufas ruinabruja",
+		},
+		[64174] = { -- Lazos listos, ¡ya!
+			"Tener el regalo del Festival de Invierno de 2026: el juguete Arrojar lazo",
+		},
+		[64175] = { -- Pongámosle un lazo
+			"Usar Arrojar lazo 5 veces",
+		},
+		[64207] = { -- Maestro de los portales del tiempo turbulentos VI
+			"Tener Maestría de los portales del tiempo en 4 semanas del evento · Montura: Perico del infinito",
+		},
+		[64227] = { -- El maestro de acertijos sanguino
+			"Amparo Umbrío · 5 · Plata vinculada (mediano)",
+		},
+		[64228] = { -- El maestro de acertijos embrujado
+			"Bosque de Cardoverde · 6 · Plata vinculada (mediano)",
+		},
+		[64229] = { -- El maestro de acertijos siniestro
+			"Expedición de Estelagris · 7 · Plata vinculada (mediano)",
+		},
+		[64230] = { -- El maestro de acertijos feérico
+			"Corte de la Noche · 6 · Plata vinculada (mediano)",
+		},
+		[64367] = { -- Sonarán, sonarán...
+			"Acompañar a los cantantes del barrio con tus campanas (60 veces)",
+		},
+		[64368] = { -- Eso no es para ti
+			"Devolver 10 regalos robados al árbol en la defensa",
+		},
+		[64369] = { -- Reparto de "regalos" por el árbol del Festival de Invierno
+			"Expulsar a 100 arbolicidas en la defensa del árbol",
+		},
+		[64370] = { -- Temporada de palizas
+			"Recibir 10 golpes de los aporreadores mezquinos en la defensa",
+		},
+		[64371] = { -- Brigada de Cara Melo
+			"Entregar 12 regalos de bastón de caramelo en los vecindarios de viviendas",
+		},
+		[64372] = { -- Antiarbolicidas
+			"Terminar la defensa del árbol del barrio",
+		},
+		[64416] = { -- Llamando a la puerta del comerciante
+			"Visitar al cuervo viajero en Lunargenta",
+		},
+		[64417] = { -- Adentrarse en un relato
+			"Terminar el tutorial, entrar a tu primer relato y matar un jefe · Misión: Búsqueda de conocimiento: Recuerdos y relatos",
+		},
+		[64418] = { -- El relato del maestro de acertijos recompensado
+			"Los 24 acertijos · Cristal de marga vacioluz",
+		},
+		[64423] = { -- Un relato común y corriente
+			"Cualquier relato en normal o más · Alijo de tesoros de campeón",
+		},
+		[64424] = { -- El comienzo de una historia de veterano
+			"Cualquier relato en veterano · Alijo de tesoros heroicos",
+		},
+		[64425] = { -- Sumergirse en un relato heroico
+			"Cualquier relato en heroico · Alijo de tesoros heroicos",
+		},
+		[64427] = { -- La conclusión del último enfrentamiento
+			"Último enfrentamiento, normal o más · Alijo de piedras de veneno",
+		},
+		[64428] = { -- Veterano: La conclusión del último enfrentamiento
+			"Último enfrentamiento, normal o más · Alijo de piedras de veneno",
+		},
+		[64429] = { -- Heroico: La conclusión del último enfrentamiento
+			"Último enfrentamiento, normal o más · Alijo de piedras de veneno",
+		},
+		[64431] = { -- El último enfrentamiento decisivo
+			"Último enfrentamiento con las 3 clases, normal · Alijo de tesoros heroicos",
+		},
+		[64432] = { -- Veterano: El último enfrentamiento decisivo
+			"Último enfrentamiento con las 3 clases, normal · Alijo de tesoros heroicos",
+		},
+		[64433] = { -- Heroico: El último enfrentamiento decisivo
+			"Último enfrentamiento con las 3 clases, normal · Alijo de tesoros heroicos",
+		},
+		[64440] = { -- El capítulo de la anticuaria (completado)
+			"Todas las reliquias · Cristal de marga vacioluz",
+		},
+		[64441] = { -- La historia del proveedor (completada)
+			"Armadura al máximo · Cajón de proveedor",
+		},
+		[64442] = { -- La crónica de la arcanista (completada)
+			"Todas las fórmulas · Cajón de alquimia repleto",
+		},
+		[64446] = { -- Recompensa por un relato enigmático
+			"Primer acertijo · Prisma de marga vacioluz",
+		},
+		[64464] = { -- Historias compartidas
+			"Los mismos 4 · Cuervo viajero: Tomo pequeño embrujado (juguete)",
+			"Las 52 historias · Tomo pequeño embrujado",
+		},
+		[64465] = { -- El relato completo
+			"Todo y el último enfrentamiento · Piedra de hogar de madera maldita",
 		},
 	},
 	crit = {
@@ -2019,7 +2340,7 @@ IL.GUIDES = {
 		[231493] = { "Antropología ancestral · Thirst for Knowledge · Kul'amara la Fiera (Vigía Umbracuenca, Zul'Aman, o el Bazar de Lunargenta) · 3", 2437, 44.0, 34.4 },
 		[231494] = "Hasta los huesos · Bones of My Soul · Hablante del loa Yl'mul · 4",
 		[231495] = "Los honorables med'jai · The Med'jai Medallion · Una Gema con brillo tenue (objeto que encuentras) · 6",
-		[231496] = { "No te abatas del miedo · Ghosts of the Ring · OlawuDesbloquea Atracón de Claqui (ver 16) · 6", 2512, 58.5, 47.2 },
+		[231496] = { "No te abatas del miedo · Ghosts of the Ring · OlawuDesbloquea Atracón de Claqui · 6", 2512, 58.5, 47.2 },
 		[231497] = "Un vínculo de hermanos · Aol'ggin · 3",
 		[231498] = "Los problemas de Marisma Mlurkkr · Trouble in the Swamp · Ra'kamu · 9",
 		[231499] = "Hay algo malo adentro · Somethin's Not Right · Exploradora Oma'ema · 11",
@@ -2444,7 +2765,7 @@ IL.GUIDES = {
 			["La tripulación de Tokka"] = "La tripulación de Tokka · Venom Fishing: Proof is in the Ooze · Capitán Tokka (Desembarco de Tokka; ver Profesiones) · 5",
 			["Los honorables med'jai"] = "Los honorables med'jai · The Med'jai Medallion · Una Gema con brillo tenue (objeto que encuentras) · 6",
 			["Los problemas de Marisma Mlurkkr"] = "Los problemas de Marisma Mlurkkr · Trouble in the Swamp · Ra'kamu · 9",
-			["No te abatas del miedo"] = { "No te abatas del miedo · Ghosts of the Ring · OlawuDesbloquea Atracón de Claqui (ver 16) · 6", 2512, 58.5, 47.2 },
+			["No te abatas del miedo"] = { "No te abatas del miedo · Ghosts of the Ring · OlawuDesbloquea Atracón de Claqui · 6", 2512, 58.5, 47.2 },
 			["Un vínculo de hermanos"] = "Un vínculo de hermanos · Aol'ggin · 3",
 			["Una leyenda viviente"] = "Una leyenda viviente · Kehiah · 8",
 		},

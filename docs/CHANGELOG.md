@@ -9,6 +9,27 @@ Dos números de versión (D-48):
 Desde 12.1.0.1 cada entrada lleva las dos: `[pública] · build interna`. Las anteriores solo
 tienen la build interna.
 
+## [12.1.7.2] · build 15.1.1 — 2026-12-11
+
+**Z** (menor): los **120 logros nuevos del parche 12.1.7** y sus guías. 301 pruebas.
+
+### Nuevo
+- **Relatos** en la pestaña Logros: la categoría nueva del juego va dentro de Midnight, al final
+  como en la ventana del juego, dividida en *Jefes* y *Niveles*.
+- Los 120 logros del 12.1.7 tienen expansión, disponibilidad y de qué otros logros son parte:
+  Relatos (106, incluidas las recompensas del cuervo viajero), Festival de Invierno (8),
+  Cronoleyenda (4), Cronoviajes (1, con la montura *Perico del infinito*) y Misiones de Midnight (1).
+- **Guías del 12.1.7**: 87 logros nuevos con *Guía ItemLens* (jefes de Relatos con su lugar,
+  recompensas del cuervo viajero, Festival de Invierno, Cronoleyenda, la campaña del parche), en
+  español y en inglés. Ahora son **471 logros** con guía (antes 375).
+- Los logros **Veterano** y **Heroico** sin guía propia usan la de su versión normal (mismo jefe,
+  mismo lugar). También aplica a 9 calabozos heroicos de Midnight.
+
+### Cambiado
+- Datos de logros de AllTheThings 5.5.3 y de la API de Blizzard del 8 de diciembre.
+- *Visiones horribles revividas* ya dice que pide las 8 máscaras y que no se puede conseguir
+  desde Midnight.
+
 ## [12.1.7.1] · build 15.1.0 — 2026-12-02
 
 **Y** (configuración): primera versión para el **parche 12.1.7**. 297 pruebas.

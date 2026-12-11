@@ -44,6 +44,7 @@ local CHARACTER, QUESTS, EXPLORATION, PVP, DUNGEONS = 92, 96, 97, 95, 168
 local PROFESSIONS, REPUTATION, EVENTS, PETS, COLLECTIONS = 169, 201, 155, 15117, 15246
 local FEATURES, FEATS, LEGACY, GUILD, DELVES, HOUSING = 15301, 81, 15234, 15076, 15522, 15606
 local MOUNTS, TOYS = 15248, 15247 -- Collections › Mounts / Toy Box
+local TALEBOUND = 15625 -- Talebound, new root in 12.1.7 (D-87) / Relatos, raíz nueva del 12.1.7 (D-87)
 
 -- The list goes by expansion (D-78): General, Midnight … Classic, No expansion; inside each one
 -- the sections in this order. "dungeons"/"raids" split Dungeons & Raids; the old expansions the
@@ -52,12 +53,12 @@ local MOUNTS, TOYS = 15248, 15247 -- Collections › Mounts / Toy Box
 -- las secciones en este orden. "dungeons"/"raids" separan Calabozos y bandas; las expansiones
 -- viejas que el juego no separa quedan juntas (DUNGEONS).
 local SECTION_ORDER = { EXPLORATION, QUESTS, PVP, "dungeons", "raids", DUNGEONS, PROFESSIONS, REPUTATION, EVENTS,
-	PETS, COLLECTIONS, FEATURES, DELVES, HOUSING, FEATS, LEGACY }
+	PETS, COLLECTIONS, FEATURES, DELVES, HOUSING, FEATS, LEGACY, TALEBOUND }
 local GENERAL = { [CHARACTER] = true, [GUILD] = true } -- not of any expansion / de ninguna expansión
 -- Roots whose sub-categories are topics (a profession, a holiday…), not expansions: one more level.
 -- Raíces cuyas subcategorías son temas (una profesión, una festividad…), no expansiones: un nivel más.
 local SUBDIVIDED = { [PVP] = true, [PROFESSIONS] = true, [EVENTS] = true, [PETS] = true, [COLLECTIONS] = true,
-	[FEATURES] = true, [FEATS] = true, [LEGACY] = true }
+	[FEATURES] = true, [FEATS] = true, [LEGACY] = true, [TALEBOUND] = true }
 -- Dungeons & Raids sub-categories → { expansion, "d" dungeon | "r" raid | nil both }.
 -- Subcategorías de Calabozos y bandas → { expansión, "d" calabozo | "r" banda | nil ambos }.
 local DUNGEON_CATS = { [14808] = { 1 }, [14805] = { 2 }, [14806] = { 3, "d" }, [14922] = { 3, "r" },
@@ -70,7 +71,7 @@ local EXP_CAT_EXTRA = { [15465] = 10 } -- Exploration › Dragon Isles / Explora
 -- Order of the roots in the list. / Orden de las raíces en la lista.
 -- Same order as the game's achievement window (D-72). / El mismo orden que la ventana del juego (D-72).
 local ROOT_ORDER = { CHARACTER, QUESTS, EXPLORATION, PVP, DUNGEONS, PROFESSIONS, REPUTATION, EVENTS, PETS,
-	COLLECTIONS, FEATURES, DELVES, HOUSING, LEGACY, FEATS, GUILD }
+	COLLECTIONS, FEATURES, DELVES, HOUSING, LEGACY, FEATS, GUILD, TALEBOUND }
 
 -- Excluded content that an included achievement may ask for → requirement text.
 -- Contenido excluido que un logro incluido puede pedir → texto de requisito.

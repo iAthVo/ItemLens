@@ -10,7 +10,13 @@ IL.GUIDES = {
 	ach = {
 		[41287] = { -- Windrunner Spire
 			{ "Windrunner Spire · Eversong Woods · 81 · Emberdawn · Derelict Duo (Kalis and Latch) · Commander Kroluk · The Restless Heart", 2395, 35.5, 78.8 },
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+			"Murder Row",
+			"Tip: the +12 one is the reachable one for most players; time all 8 at +12 and you get the feat.",
+		},
+		[41288] = { -- Heroic: Windrunner Spire
+			{ "Windrunner Spire · Eversong Woods · 81 · Emberdawn · Derelict Duo (Kalis and Latch) · Commander Kroluk · The Restless Heart", 2395, 35.5, 78.8 },
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 			"Murder Row",
 			"Tip: the +12 one is the reachable one for most players; time all 8 at +12 and you get the feat.",
 		},
@@ -22,7 +28,7 @@ IL.GUIDES = {
 			"Chapters: Dis Was Our Land · Where War Slumbers · Path of de Hash'ey · De Amani Never Die. Reward: Amani appearances for Darkspear trolls.",
 		},
 		[41804] = { -- One Does Not Simply Walk Into Harandar
-			"Chapters: Of Caves and Cradles · Emergence · Call of the Goddess. Finishing the Harandar campaign also unlocks the haranir race (see 8).",
+			"Series: Of Caves and Cradles · Emergence · Call of the Goddess. Finishing the Harandar campaign also unlocks the Haranir race.",
 		},
 		[41805] = { -- Arator's Journey
 			"Chapters: The Path of Light · Regrets of the Past. It starts at the Sunwell with Alonsus Faol and Arator, visits places of the Light across the Eastern Kingdoms and ends at the Arcantina (you get the Personal Key to the Arcantina).",
@@ -32,7 +38,11 @@ IL.GUIDES = {
 		},
 		[41960] = { -- Murder Row
 			{ "Murder Row · Silvermoon · 83 · Kystia Manaheart · Zaen Bladesorrow · Xathuux the Annihilator · Lithiel Cinderfury", 2393, 57.0, 61.0 },
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+		},
+		[41961] = { -- Heroic: Murder Row
+			{ "Murder Row · Silvermoon · 83 · Kystia Manaheart · Zaen Bladesorrow · Xathuux the Annihilator · Lithiel Cinderfury", 2393, 57.0, 61.0 },
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 		},
 		[42045] = { -- Midnight
 			"You need level 78 to start the introduction. There are 17 chapters; the campaign gets you almost to level 90 (then world quests).",
@@ -244,7 +254,13 @@ IL.GUIDES = {
 		},
 		[61212] = { -- Magisters' Terrace
 			"Magisters' Terrace · Isle of Quel'Danas 63.00 15.00 · 90 · Arcanotron Custos · Seranel Sunlash · Gemellus · Degentrius",
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+			"Den of Nalorakk",
+			"Tip: the +12 one is the reachable one for most players; time all 8 at +12 and you get the feat.",
+		},
+		[61213] = { -- Heroic: Magisters' Terrace
+			"Magisters' Terrace · Isle of Quel'Danas 63.00 15.00 · 90 · Arcanotron Custos · Seranel Sunlash · Gemellus · Degentrius",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 			"Den of Nalorakk",
 			"Tip: the +12 one is the reachable one for most players; time all 8 at +12 and you get the feat.",
 		},
@@ -513,7 +529,11 @@ IL.GUIDES = {
 		},
 		[61508] = { -- Voidscar Arena
 			{ "Voidscar Arena · Slayer's Rise (Voidstorm) · 90 · Taz'Rah · Atroxus · Charonus", 2444, 53.7, 34.0 },
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+		},
+		[61509] = { -- Heroic: Voidscar Arena
+			{ "Voidscar Arena · Slayer's Rise (Voidstorm) · 90 · Taz'Rah · Atroxus · Charonus", 2444, 53.7, 34.0 },
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 		},
 		[61520] = { -- Explore Harandar
 			"Discover: Har'kuai · The Den of Echoes · Fungara Village · Vale of Mists · Gloom Mire · Har'alnor · Blooming Lattice · Har'mara · Har'athir · The Den · The Grudge Pit · The Blinding Bloom · The Rift of Aln.",
@@ -560,23 +580,43 @@ IL.GUIDES = {
 		},
 		[61638] = { -- Den of Nalorakk
 			{ "Den of Nalorakk · Zul'Aman, southwest · 88 · The Hoardmonger · Sentinel of Winter · Nalorakk", 2437, 31.0, 84.0 },
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 		},
 		[61639] = { -- Maisara Caverns
 			{ "Maisara Caverns · Zul'Aman · 88 · Muro'jin and Nekraxx · Vordaza · Rak'tul · Rak'tul, Vessel of Souls", 2437, 43.9, 39.7 },
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 			"Voidscar Arena",
 			"Tip: the +12 one is the reachable one for most players; time all 8 at +12 and you get the feat.",
 		},
 		[61640] = { -- Nexus-Point Xenas
 			{ "Nexus-Point Xenas · Voidstorm · 90 · Chief Corewright Kasreth · Corewarden Nysarra · Lothraxion", 2405, 64.75, 61.75 },
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 			"The Blinding Vale",
 			"Tip: the +12 one is the reachable one for most players; time all 8 at +12 and you get the feat.",
 		},
 		[61641] = { -- The Blinding Vale
 			{ "The Blinding Vale · Harandar, southwest · 88 · Lightblossom Trinity · Ikuzz the Light Hunter · Lightwarden Ruia · Ziekket", 2413, 26.8, 78.0 },
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+		},
+		[61642] = { -- Heroic: Den of Nalorakk
+			{ "Den of Nalorakk · Zul'Aman, southwest · 88 · The Hoardmonger · Sentinel of Winter · Nalorakk", 2437, 31.0, 84.0 },
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+		},
+		[61644] = { -- Heroic: Maisara Caverns
+			{ "Maisara Caverns · Zul'Aman · 88 · Muro'jin and Nekraxx · Vordaza · Rak'tul · Rak'tul, Vessel of Souls", 2437, 43.9, 39.7 },
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+			"Voidscar Arena",
+			"Tip: the +12 one is the reachable one for most players; time all 8 at +12 and you get the feat.",
+		},
+		[61646] = { -- Heroic: Nexus-Point Xenas
+			{ "Nexus-Point Xenas · Voidstorm · 90 · Chief Corewright Kasreth · Corewarden Nysarra · Lothraxion", 2405, 64.75, 61.75 },
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+			"The Blinding Vale",
+			"Tip: the +12 one is the reachable one for most players; time all 8 at +12 and you get the feat.",
+		},
+		[61648] = { -- Heroic: The Blinding Vale
+			{ "The Blinding Vale · Harandar, southwest · 88 · Lightblossom Trinity · Ikuzz the Light Hunter · Lightwarden Ruia · Ziekket", 2413, 26.8, 78.0 },
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 		},
 		[61706] = { -- Herald of the Goddess
 			"Get the Echo of Aln'sharan (see below)",
@@ -886,7 +926,8 @@ IL.GUIDES = {
 			"Before each round, open the achievement and pick 3 drinks you don't have yet.",
 			"Talk to the NPCs before going to Razia: Heron's drink only shows up at Razia after talking to Heron.",
 			"Special assignments unlock after doing 3 world quests in the zone.",
-			"(unconfirmed) It probably does not count in a raid group (almost no world quest counts in raids since BfA); do it solo or in a 5-player group.",
+			"Confirmed in game: kill the 10 bats in a party, then switch to a raid to taste the 12 drinks, and finally go back to a party to complete the quest.",
+			"In a raid the quest counter stops updating, but the achievement criteria still get marked. So for achievements like this, the actions (talking to NPCs, using items) can be done in a raid and the progress still counts.",
 			"(unconfirmed) Still to confirm: whether the 3 drinks you taste count or only the one you choose, and the NPC names.",
 		},
 		[62188] = { -- More Than Just Their Roots
@@ -965,7 +1006,10 @@ IL.GUIDES = {
 			"Defend the Sunwell during the pre-launch event (promotional rewards)",
 		},
 		[62282] = { -- Altar of Fangs
-			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation (see 4).",
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
+		},
+		[62283] = { -- Heroic: Altar of Fangs
+			"Tips: killing the final boss on Mythic also counts for Heroic and Normal (\"or higher\"), and a keystone counts as Mythic. Note: the season rotation applies to Heroic and Mythic: dungeons that aren't in the current season can only be done on Normal until they return to the rotation.",
 		},
 		[62288] = { -- Eversong Woods: The Highest Peaks
 			"Decor: \"Eversong Lantern\" Painting",
@@ -1464,6 +1508,9 @@ IL.GUIDES = {
 			{ "Another spot: by hand", 2509, 42.8, 68.6 },
 			{ "Another spot: by hand", 2509, 43.2, 61.8 },
 		},
+		[63604] = { -- Cronoleyenda: Tyr
+			"The 5 parts of Tyr's story · Origin of the Silver Hand",
+		},
 		[63605] = { -- Souvenir Seeker, Founder's Point
 			"The 60 from Founder's Point",
 		},
@@ -1600,6 +1647,9 @@ IL.GUIDES = {
 		[63685] = { -- BlizzCon 2026
 			"Log in during BlizzCon 2026 (decor rug)",
 		},
+		[63691] = { -- Cronoleyenda: Thrall
+			"The 5 parts of Thrall's story · History of the First Warchief",
+		},
 		[63692] = { -- Kith'ix
 			"there are enemies patrolling on the way to the portal; go as a group.",
 			"Kill it on any difficulty",
@@ -1612,6 +1662,18 @@ IL.GUIDES = {
 		},
 		[63699] = { -- World Wide Trainer
 			"Win an arena match in 4 arenas: Nagrand Arena, Ruins of Lordaeron, Tol'Viron Arena and Hook Point",
+		},
+		[63710] = { -- Cronoleyenda: Titanes
+			"The 4 parts of the Titans' story · A Brief History of the Titans",
+		},
+		[63712] = { -- Cronoleyenda: Jaina
+			"The 3 parts of Jaina's story (unconfirmed) · Tome of the Sea",
+		},
+		[63713] = { -- Avance del Paso Horadado
+			"Finish the Coreway Advance storyline: it is the patch campaign, Return to Dornogal (unconfirmed). 10 points. Account-wide.",
+			"Help Arator, Brinthe, Dagran Thaurissan II and Brann Bronzebeard find a way into the damaged Coreway in Dornogal, to chase Xal'atath.",
+			"Starts in Silvermoon (unconfirmed): the campaign takes you from Silvermoon to Dornogal; look for the campaign marker on the map.",
+			"The achievement is awarded with the last quest: Worldcore Revealed (unconfirmed).",
 		},
 		[63714] = { -- WoW's 22nd Anniversary
 			"Log in during the anniversary (per character)",
@@ -1652,6 +1714,156 @@ IL.GUIDES = {
 		[63728] = { -- A Few More Can't Hurt
 			"50 lost treasures",
 		},
+		[63729] = { -- El gigante del Bosque de Cardoverde
+			"Mobog · Greenbriar",
+		},
+		[63734] = { -- Veterano: El gigante del Bosque de Cardoverde
+			"Mobog · Greenbriar",
+		},
+		[63735] = { -- Heroico: El gigante del Bosque de Cardoverde
+			"Mobog · Greenbriar",
+		},
+		[63737] = { -- La bruja del bosque
+			"Granny Gardener · Greenbriar",
+		},
+		[63738] = { -- Veterano: La bruja del bosque
+			"Granny Gardener · Greenbriar",
+		},
+		[63741] = { -- Heroico: La bruja del bosque
+			"Granny Gardener · Greenbriar",
+		},
+		[63743] = { -- La bruja de las fieras
+			"Ylska Vilefang · Greenbriar",
+		},
+		[63744] = { -- Veterano: La bruja de las fieras
+			"Ylska Vilefang · Greenbriar",
+		},
+		[63745] = { -- Heroico: La bruja de las fieras
+			"Ylska Vilefang · Greenbriar",
+		},
+		[63748] = { -- El lord mariscal
+			"Konrad von Sonnesheim · Shadowshelter",
+		},
+		[63749] = { -- Veterano: El lord mariscal
+			"Konrad von Sonnesheim · Shadowshelter",
+		},
+		[63754] = { -- El obispo vampiro
+			"Alexandre Dozsenc · Shadowshelter",
+		},
+		[63755] = { -- Veterano: El obispo vampiro
+			"Alexandre Dozsenc · Shadowshelter",
+		},
+		[63758] = { -- Heroico: El obispo vampiro
+			"Alexandre Dozsenc · Shadowshelter",
+		},
+		[63760] = { -- La reina de las hadas
+			"Tilywth · Court of Night",
+		},
+		[63761] = { -- Veterano: La reina de las hadas
+			"Tilywth · Court of Night",
+		},
+		[63762] = { -- Heroico: La reina de las hadas
+			"Tilywth · Court of Night",
+		},
+		[63764] = { -- El rey de la pesadilla
+			"Maernok · Court of Night",
+		},
+		[63765] = { -- Veterano: El rey de la pesadilla
+			"Maernok · Court of Night",
+		},
+		[63766] = { -- Heroico: El rey de la pesadilla
+			"Maernok · Court of Night",
+		},
+		[63768] = { -- El tirano Hadal
+			"Zzyg'th · Graystar",
+		},
+		[63769] = { -- Veterano: El tirano Hadal
+			"Zzyg'th · Graystar",
+		},
+		[63770] = { -- Heroico: El tirano Hadal
+			"Zzyg'th · Graystar",
+		},
+		[63772] = { -- El heraldo del más allá
+			"Chathoa · Graystar",
+		},
+		[63773] = { -- Veterano: El heraldo del más allá
+			"Chathoa · Graystar",
+		},
+		[63774] = { -- Heroico: El heraldo del más allá
+			"Chathoa · Graystar",
+		},
+		[63776] = { -- El último enfrentamiento
+			"Veteran / Heroic: The Last Stand: on Veteran / Heroic · Bound silver",
+			"The Ripper's / Occultist's / Inquisitor's Last Stand: beat it with that class (any difficulty) · Bound silver",
+			"Veteran: … (the 3 classes): with that class on Veteran · Bound silver",
+			"Each title needs its own Heroic run with that class: it is not shared.",
+			"The 3 classes on Heroic also give a Mythic item.",
+		},
+		[63777] = { -- Veterano: El último enfrentamiento
+			"Veteran / Heroic: The Last Stand: on Veteran / Heroic · Bound silver",
+			"The Ripper's / Occultist's / Inquisitor's Last Stand: beat it with that class (any difficulty) · Bound silver",
+			"Veteran: … (the 3 classes): with that class on Veteran · Bound silver",
+			"Each title needs its own Heroic run with that class: it is not shared.",
+			"The 3 classes on Heroic also give a Mythic item.",
+		},
+		[63778] = { -- Heroico: El último enfrentamiento
+			"Veteran / Heroic: The Last Stand: on Veteran / Heroic · Bound silver",
+			"The Ripper's / Occultist's / Inquisitor's Last Stand: beat it with that class (any difficulty) · Bound silver",
+			"Veteran: … (the 3 classes): with that class on Veteran · Bound silver",
+			"Each title needs its own Heroic run with that class: it is not shared.",
+			"The 3 classes on Heroic also give a Mythic item.",
+		},
+		[63780] = { -- Heroico: El lord mariscal
+			"Konrad von Sonnesheim · Shadowshelter",
+		},
+		[63804] = { -- Heroico: El último enfrentamiento del destripador
+			"As the Ripper on Heroic · Title Monster Hunter",
+		},
+		[63808] = { -- Heroico: El último enfrentamiento del ocultista
+			"As the Occultist on Heroic · Title of the Winding Path",
+		},
+		[63812] = { -- Heroico: El último enfrentamiento del inquisidor
+			"As the Inquisitor on Heroic · Title of the Sacred Flame",
+		},
+		[63814] = { -- Moneda de viajero
+			"100,000 · Bound silver (small)",
+		},
+		[63815] = { -- Bolso de viajero
+			"200,000 · Bound silver (small)",
+		},
+		[63816] = { -- Alijo de viajero
+			"300,000 · Bound silver (medium)",
+		},
+		[63817] = { -- Tesoro de viajero
+			"400,000 · Bound silver (medium)",
+		},
+		[63818] = { -- Fortuna de viajero
+			"500,000 · Bound silver (large)",
+		},
+		[63819] = { -- Un relato enigmático
+			"Any · 1 · Bound silver",
+		},
+		[63820] = { -- El relato del maestro de acertijos
+			"The 4 above · 24 · Bound silver (large)",
+		},
+		[63821] = { -- El destripador y el escriba
+			"Scribe · Every Ripper upgrade · Bound silver (huge)",
+		},
+		[63822] = { -- El ocultista y el escriba
+			"Scribe · Every Occultist upgrade · Bound silver (huge)",
+		},
+		[63823] = { -- El inquisidor y el escriba
+			"Scribe · Every Inquisitor upgrade · Bound silver (huge)",
+		},
+		[63824] = { -- La historia del proveedor
+			"Purveyor · Fully upgrade your armor · Bound silver (huge)",
+		},
+		[63825] = { -- La crónica de la arcanista
+			"Arcanist (potions and flasks) · Every recipe · Bound silver (huge)",
+		},
+		[63826] = { -- El capítulo de la anticuaria
+			"Antiquarian (passive bonuses) · Activate every relic · Bound silver (huge)",
+		},
 		[63830] = { -- Fungal Not Frugal
 			"Get the Sporebearing Fungal Strider in Harandar",
 		},
@@ -1660,6 +1872,21 @@ IL.GUIDES = {
 		},
 		[64039] = { -- Fabled Let Me Solo Him: Kindo'jan
 			"Only at tier 11 before the second reset · Title: Famed Slayer of the First Hash'ey",
+		},
+		[64135] = { -- Las historias del Bosque de Cardoverde
+			"11 stories · Bound silver (large)",
+		},
+		[64136] = { -- La historia de Amparo Umbrío
+			"16 stories · Bound silver (large)",
+		},
+		[64137] = { -- Los versos de la Corte de la Noche
+			"5 stories · Bound silver (large)",
+		},
+		[64138] = { -- La historia de la expedición de Estelagris
+			"20 stories · Bound silver (large)",
+		},
+		[64139] = { -- Historias para compartir
+			"The 4 above (52) · Title the Listener",
 		},
 		[64140] = { -- Winds of Particularly Mysterious Fortune
 			"5 days logged in during the September 2026 event (500 trader's tenders)",
@@ -1672,6 +1899,100 @@ IL.GUIDES = {
 		},
 		[64162] = { -- Drustvar Choc-O-Drop Designer
 			"The 3 from a Drustvar neighborhood: Bewitched Berry Bites, Hexed Honeycombs, Witchbane Truffles",
+		},
+		[64174] = { -- Lazos listos, ¡ya!
+			"Have the 2026 Feast of Winter Veil gift: the Lasso Toss toy",
+		},
+		[64175] = { -- Pongámosle un lazo
+			"Use Lasso Toss 5 times",
+		},
+		[64207] = { -- Maestro de los portales del tiempo turbulentos VI
+			"Reach Timewalking Portal Mastery in 4 weeks of the event · Mount: Infinite Parakeet",
+		},
+		[64227] = { -- El maestro de acertijos sanguino
+			"Shadowshelter · 5 · Bound silver (medium)",
+		},
+		[64228] = { -- El maestro de acertijos embrujado
+			"Greenbriar Forest · 6 · Bound silver (medium)",
+		},
+		[64229] = { -- El maestro de acertijos siniestro
+			"Graystar Expedition · 7 · Bound silver (medium)",
+		},
+		[64230] = { -- El maestro de acertijos feérico
+			"Court of Night · 6 · Bound silver (medium)",
+		},
+		[64367] = { -- Sonarán, sonarán...
+			"Join the neighborhood carolers with your bells (60 times)",
+		},
+		[64368] = { -- Eso no es para ti
+			"Return 10 stolen gifts to the tree during the defense",
+		},
+		[64369] = { -- Reparto de "regalos" por el árbol del Festival de Invierno
+			"Drive off 100 tree-killers during the tree defense",
+		},
+		[64370] = { -- Temporada de palizas
+			"Take 10 hits from the petty bashers during the defense",
+		},
+		[64371] = { -- Brigada de Cara Melo
+			"Deliver 12 candy cane gifts in the housing neighborhoods",
+		},
+		[64372] = { -- Antiarbolicidas
+			"Finish the neighborhood tree defense",
+		},
+		[64416] = { -- Llamando a la puerta del comerciante
+			"Visit the traveling raven in Silvermoon",
+		},
+		[64417] = { -- Adentrarse en un relato
+			"Finish the tutorial, enter your first tale and kill a boss · Quest: Lore Seeker: Memories and Tales",
+		},
+		[64418] = { -- El relato del maestro de acertijos recompensado
+			"All 24 riddles · Voidlight Marl Crystal",
+		},
+		[64423] = { -- Un relato común y corriente
+			"Any tale on Normal or higher · Cache of champion treasures",
+		},
+		[64424] = { -- El comienzo de una historia de veterano
+			"Any tale on Veteran · Cache of heroic treasures",
+		},
+		[64425] = { -- Sumergirse en un relato heroico
+			"Any tale on Heroic · Cache of heroic treasures",
+		},
+		[64427] = { -- La conclusión del último enfrentamiento
+			"Last Stand, Normal or higher · Cache of venom stones",
+		},
+		[64428] = { -- Veterano: La conclusión del último enfrentamiento
+			"Last Stand, Normal or higher · Cache of venom stones",
+		},
+		[64429] = { -- Heroico: La conclusión del último enfrentamiento
+			"Last Stand, Normal or higher · Cache of venom stones",
+		},
+		[64431] = { -- El último enfrentamiento decisivo
+			"Last Stand with the 3 classes, Normal · Cache of heroic treasures",
+		},
+		[64432] = { -- Veterano: El último enfrentamiento decisivo
+			"Last Stand with the 3 classes, Normal · Cache of heroic treasures",
+		},
+		[64433] = { -- Heroico: El último enfrentamiento decisivo
+			"Last Stand with the 3 classes, Normal · Cache of heroic treasures",
+		},
+		[64440] = { -- El capítulo de la anticuaria (completado)
+			"Every relic · Voidlight Marl Crystal",
+		},
+		[64441] = { -- La historia del proveedor (completada)
+			"Armor fully upgraded · Purveyor's crate",
+		},
+		[64442] = { -- La crónica de la arcanista (completada)
+			"Every recipe · Overflowing alchemy crate",
+		},
+		[64446] = { -- Recompensa por un relato enigmático
+			"First riddle · Voidlight Marl Prism",
+		},
+		[64464] = { -- Historias compartidas
+			"The same 4 · Traveling raven: Small Haunted Tome (toy)",
+			"All 52 stories · Small Haunted Tome",
+		},
+		[64465] = { -- El relato completo
+			"Everything and the Last Stand · Hearthstone of Cursed Wood",
 		},
 	},
 	crit = {
@@ -2017,7 +2338,7 @@ IL.GUIDES = {
 		[231493] = { "Ancient Anthropology · Thirst for Knowledge · Kul'amara the Fierce (Shadebasin Watch, Zul'Aman, or the Silvermoon Bazaar) · 3", 2437, 44.0, 34.4 },
 		[231494] = "Bone Deep · Bones of My Soul · Loa Speaker Yl'mul · 4",
 		[231495] = "The Honored Med'jai · The Med'jai Medallion · A Dimly Glowing Gem (an item you find) · 6",
-		[231496] = { "Don't be Afrayed · Ghosts of the Ring · Olawu · Unlocks Claqui's Binge (see 16) · 6", 2512, 58.5, 47.2 },
+		[231496] = { "Don't be Afrayed · Ghosts of the Ring · Olawu · Unlocks Claqui's Binge · 6", 2512, 58.5, 47.2 },
 		[231497] = "A Bond of Brothers · Aol'ggin · 3",
 		[231498] = "The Troubles of Mlurkkr Mire · Trouble in the Swamp · Ra'kamu · 9",
 		[231499] = "Somethin' Bad Inside · Somethin's Not Right · Scout Oma'ema · 11",
@@ -2437,7 +2758,7 @@ IL.GUIDES = {
 			["A Bond of Brothers"] = "A Bond of Brothers · Aol'ggin · 3",
 			["Ancient Anthropology"] = { "Ancient Anthropology · Thirst for Knowledge · Kul'amara the Fierce (Shadebasin Watch, Zul'Aman, or the Silvermoon Bazaar) · 3", 2437, 44.0, 34.4 },
 			["Bone Deep"] = "Bone Deep · Bones of My Soul · Loa Speaker Yl'mul · 4",
-			["Don't be Afrayed"] = { "Don't be Afrayed · Ghosts of the Ring · Olawu · Unlocks Claqui's Binge (see 16) · 6", 2512, 58.5, 47.2 },
+			["Don't be Afrayed"] = { "Don't be Afrayed · Ghosts of the Ring · Olawu · Unlocks Claqui's Binge · 6", 2512, 58.5, 47.2 },
 			["Living Legend"] = "Living Legend · Kehiah · 8",
 			["Somethin' Bad Inside"] = "Somethin' Bad Inside · Somethin's Not Right · Scout Oma'ema · 11",
 			["Strange Friends in Odd Places"] = "Strange Friends in Odd Places · Dealing with Pests · Ofi the Cunning (Tokka's Landing) · 7",

@@ -15,7 +15,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 DOC, EXPORT = sys.argv[1], sys.argv[2]
 PRIVATE = [n.strip().lower() for n in (sys.argv[3] if len(sys.argv) > 3 else "").split(",") if n.strip()]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "Data", "iLs_Guides.lua")
-SKIP_FILES = {"LogrosDoc.md", "EstadoGuias.md", "Pendientes.md"}
+SKIP_FILES = {"LogrosDoc.md", "EstadoGuias.md", "Pendientes.md", "Novedades_12.1.7.md"}  # D-88: a patch list, not a guide / lista del parche, no guía
 MAX_STEP = 420
 MIN_ID = 41000  # Midnight-era IDs only / solo IDs de la era de Midnight
 
@@ -105,12 +105,22 @@ SOURCE_FIX = [
     (r"Según Reins of Pain, algunos", "Según reportes de jugadores, algunos"),
     (r"Revisa cuándo está activa en Today in WoW\.", "Revisa en el calendario del juego cuándo está activa."),
     (r"^Los dos estaban hechos en tu exportación[^.]*\.$", ""),
+    # D-88: my own translation of a name with no official one yet / traducción propia de un nombre sin oficial
+    (r",\s*traducción mía\)", ")"),
+    (r"\s*\(traducción mía\)", ""),
+    # D-88: research notes of Relatos.md and others / notas de la investigación de Relatos.md y otros
+    (r"^\(por confirmar\) Una página \(talepuzzle\).*me quedo con eso\.$", ""),
+    (r",\s*según la API\)", ")"),
+    (r"\s*El logro se obtuvo con este flujo\.", ""),
+    (r'\s*\(las guías dicen que la campaña "te lleva de Lunargenta a Dornogal"; busca el signo de campaña en el mapa\)',
+     ": la campaña te lleva de Lunargenta a Dornogal; busca el signo de campaña en el mapa"),
+    (r"\s*\((?:sección|ver) \d+\)", ""),  # a LogrosDoc section / una sección del LogrosDoc
 ]
 SOURCE_FIX = [(re.compile(a), b) for a, b in SOURCE_FIX]
 # Anything left is reported, so a new LogrosDoc note does not slip into the addon.
 # Lo que quede se avisa, para que una nota nueva de LogrosDoc no se cuele en el addon.
 FORBIDDEN = re.compile(r"method|wowhead|icy ?veins|youtube|warcraft ?wiki|tomtom|/ttpaste|gamerpillar|reddit|"
-                       r"mmo-?champion|wowpedia|zygor|data ?for ?azeroth|simple ?armory|por mí\b|traducción mía|\baddons?\b|\btraduje\b|avísame|curseforge|wago|github|alter ?time|today in wow|reins of pain|tu exportación", re.I)
+                       r"mmo-?champion|wowpedia|zygor|data ?for ?azeroth|simple ?armory|por mí\b|traducción mía|\baddons?\b|\btraduje\b|avísame|curseforge|wago|github|alter ?time|today in wow|reins of pain|tu exportación|talepuzzle|me quedo con|según la api|las guías dicen|\((?:sección|ver) \d+\)", re.I)
 leftovers = set()
 def sources(s):
     for rx, rep in SOURCE_FIX:
@@ -152,9 +162,16 @@ def step_of(text, where=None):
     if len(text) > MAX_STEP: text = text[:MAX_STEP - 1].rsplit(" ", 1)[0] + "…"
     return [text, where[0], where[1], where[2]] if where else text
 
-def match_ach(name):
+def match_ach(name, near=None):
     n = re.sub(r"\((meta|proeza|por personaje|por confirmar)\)", "", name or "", flags=re.I)
     ids = [i for i in by_name.get(norm(n), []) if i >= MIN_ID]
+    # D-88: a repeated name (El relato completo: 63798 and 64465) → the one in the same category as
+    # the other achievements of the section. / Un nombre repetido → el de la misma categoría que los
+    # demás logros de la sección.
+    if len(ids) > 1 and near:
+        cats = {ACH[str(a)]["category"] for a in near if str(a) in ACH}
+        same = [i for i in ids if ACH[str(i)]["category"] in cats]
+        if same: ids = same
     return pick(ids)
 
 def ids_for_title(title, anchors):
@@ -258,7 +275,7 @@ for path in sorted(glob.glob(os.path.join(DOC, "*.md"))):
                 crit_text_cid[(caid, key)] = cid  # for the English text / para el texto en inglés
                 continue
             # 2) a row that is itself an achievement / una fila que es un logro
-            aid = match_ach(name)
+            aid = match_ach(name, topic_achs or cur)
             if aid and aid not in cur:
                 add_steps([aid], step_of(text or name, where))
                 topic_achs.append(aid)
@@ -282,6 +299,20 @@ for path in sorted(glob.glob(os.path.join(DOC, "*.md"))):
             st = step_of(body, coords(body))
             if st: topic_tips.append(st)
     flush_topic()
+
+# D-88: "Veterano: X" / "Heroico: X" without a guide take the guide of X (same place, same boss; the
+# LogrosDoc writes the difficulties as columns of one row).
+# D-88: "Veterano: X" / "Heroico: X" sin guía toman la guía de X (mismo lugar, mismo jefe; el LogrosDoc
+# escribe las dificultades como columnas de una sola fila).
+stats["by_difficulty"] = 0
+for sid, a in ACH.items():
+    aid = int(sid)
+    m = re.match(r"^(Veterano|Heroico):\s*(.+)$", a["name"])
+    if not m or aid < MIN_ID or guides.get(aid): continue
+    base = match_ach(m.group(2), [aid])
+    if base and guides.get(base):
+        guides[aid] = list(guides[base])
+        stats["by_difficulty"] += 1
 
 ###########################################################################
 # Game names (D-84): the guides say what the game shows.
@@ -552,6 +583,11 @@ print("guías en inglés (D-86): %d logros · %d criterios · %d textos de crite
 if no_en_crit: print("  textos de criterio sin inglés oficial: %d" % no_en_crit)
 unused = set(TR) - used
 if unused: print("  traducciones que ya no se usan (la línea cambió en LogrosDoc): %d" % len(unused))
+# --prune as the last argument deletes them from guides_en.json. / --prune al final las borra.
+if unused and sys.argv[-1] == "--prune":
+    with open(TR_PATH, "w", encoding="utf-8", newline="\n") as f:
+        json.dump({k: v for k, v in TR.items() if k not in unused}, f, ensure_ascii=False, indent=1, sort_keys=True)
+    print("  borradas %d de %s" % (len(unused), os.path.basename(TR_PATH)))
 if still_en:
     print("queda en inglés (%d; misiones o PNJ sin nombre oficial en las exportaciones):" % len(still_en))
     for s in sorted(still_en): print("  ·", s)
