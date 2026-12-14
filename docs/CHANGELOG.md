@@ -11,7 +11,7 @@ tienen la build interna.
 
 ## [12.1.7.3] · build 15.1.2 — 2026-12-11
 
-**Z** (menor): objetos del parche 12.1.7 con **AllTheThings 5.5.5**, objetos de misión y la
+**Z** (menor): **objetos del parche 12.1.7**, objetos de misión y la
 **tienda de Relatos**. 311 pruebas.
 
 ### Nuevo
@@ -28,7 +28,7 @@ tienen la build interna.
 ### Cambiado
 - Los nombres de objetos del mundo (cofres, tesoros) usan la traducción de México cuando existe,
   por ejemplo *Cofre de curador* y *Llave inglesa rúnica*.
-- Objetos que AllTheThings dejó de marcar como recompensa de misión ahora salen como
+- Objetos que dejaron de contar como recompensa de misión ahora salen como
   *Durante la misión*. Solo 3 objetos se quedan sin origen.
 
 ## [12.1.7.2] · build 15.1.1 — 2026-12-11
