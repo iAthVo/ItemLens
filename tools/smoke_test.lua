@@ -79,6 +79,18 @@ check(D:GetOffers("i1") == nil, "Objeto sin canjes → nil")
 -- Pseudo-vendedor del Puesto comercial
 local tp = IL.DB.vendors[-230]
 check(tp ~= nil and tp[1] == nil, "Puesto comercial (-230) existe y no tiene coordenadas")
+-- D-91: tienda de Relatos (-817, sin PNJ en ATT) y conjuntos (en) como objetos
+local tb = IL.DB.vendors[-817]
+check(tb ~= nil and tb[1] == nil and tb[4] == 12, "D-91: tienda de Relatos (-817) existe, sin coordenadas, de Midnight")
+local nTale, ensemble = 0, false
+for _, o in ipairs(IL.DB.offers.c3361 or {}) do
+	if o[1] == -817 then nTale = nTale + 1 end
+	if o[2] == 268452 then ensemble = true end
+end
+check(nTale >= 100, "D-91: plata vinculada (3361) se canjea en la tienda de Relatos (" .. nTale .. ")")
+check(ensemble, "D-91: un conjunto (268452) cuenta como objeto que se compra")
+check(IL.Int:GetNPCName(-817) == "Tienda de Relatos" and IL.Int:GetZoneName(nil, -817) == "Relatos · Tumbapluma",
+	"D-91: la tienda de Relatos tiene nombre y lugar")
 
 -- Para qué sirve (v2.0.0) -------------------------------------------------
 local sum, lines = D:GetPurpose("i194701") -- Caracola ominosa
@@ -330,7 +342,20 @@ lb, nm = D.ObtainLine(ob[6])
 check(lb == "Fabricación" and nm == "Peletería", "Fabricación: nombre de la profesión (respaldo en español)")
 check(D:GetObtainSummary("i990001") == "Botín de jefe: Jefe de prueba (+5)", "Resumen del encabezado: " .. tostring(D:GetObtainSummary("i990001")))
 check(D:GetObtain("i990002") == nil and D:GetObtain("c3008") == nil, "Sin orígenes → nil")
+-- D-90: objeto de misión (qis de ATT): marca "u" → "Durante la misión"
+IL.DB.sources[990099] = "q70199,2022,24.7,56.8,u,,,"
+local qi = D:GetObtain("i990099")
+lb = D.ObtainLine(qi[1])
+check(qi[1].k == "q" and qi[1].questItem and qi[1].map == 2022 and lb == "Durante la misión", "D-90: objeto de misión: etiqueta propia y lugar de la misión")
+lb = D.ObtainLine(ob[5])
+check(lb == "Recompensa de misión", "D-90: una recompensa normal sigue diciendo Recompensa de misión")
+check((IL.DB.sources[81891] or ""):find("^q30923,.*,u,"), "D-90: dato real: 81891 se obtiene durante la misión 30923")
 check(IL.DB.sources[15138] and IL.DB.sources[15138]:find("p165", 1, true), "Dato real: Capa de escamas de Onyxia incluye Peletería")
+-- D-89: nombres con el formato de ATT 5.5.3 (NameDB.lua + Locales/esMX.lua y esES.lua)
+check(IL.DB.headers[-801] == "Talebound" and IL.DB.headersES[-801] == "Relatos", "D-89: el encabezado de Relatos tiene nombre en inglés y en español")
+check(IL.DB.objectsES[339869] == "Cofre de curador", "D-89: objetos del mundo con el nombre de México (esMX) antes que el de España")
+local nHdr = 0 for _ in pairs(IL.DB.headers) do nHdr = nHdr + 1 end
+check(nHdr >= 200, "D-89: los nombres de encabezados no se pierden (" .. nHdr .. ")")
 
 -- Orígenes nuevos (v7.1.0): instancia sin jefe, contenedor, zona, categoría ----
 IL.DB.headers[-9001] = "Temporada de prueba"

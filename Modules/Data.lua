@@ -603,6 +603,7 @@ local function parseOrigin(s)
 		end
 		return { k = "q", id = n(1), map = n(2), x = n(3), y = n(4),
 			repeats = (f[5] == "w" and "weekly") or (f[5] == "d" and "daily") or nil,
+			questItem = f[5] == "u" or nil, -- D-90: used or received during the quest / se usa o recibe en la misión
 			repFaction = n(6), repValue = n(7), event = event, zones = zones }
 	end
 	if k == "d" then return { k = "d", id = n(1), diff = n(2) } end
@@ -729,7 +730,8 @@ function Data.ObtainLine(o)
 		-- and, for events that move around, their zones.
 		-- "Misión semanal: <evento>" (el evento dice más que un número de misión), luego el requisito
 		-- y, en eventos que cambian de lugar, sus zonas.
-		local label = (o.repeats == "weekly" and L.SRC_QUEST_WEEKLY) or (o.repeats == "daily" and L.SRC_QUEST_DAILY) or L.SRC_QUEST
+		local label = (o.questItem and L.SRC_QUEST_ITEM) or (o.repeats == "weekly" and L.SRC_QUEST_WEEKLY)
+			or (o.repeats == "daily" and L.SRC_QUEST_DAILY) or L.SRC_QUEST
 		local name = (o.event and Int:GetHeaderName(o.event)) or Int:GetQuestTitle(o.id)
 		local where = zoneWhere(o.map)
 		if o.repFaction then

@@ -103,6 +103,7 @@ local EN = {
 	SRC_QUEST          = "Quest reward",
 	SRC_QUEST_WEEKLY   = "Weekly quest",
 	SRC_QUEST_DAILY    = "Daily quest",
+	SRC_QUEST_ITEM     = "During quest", -- D-90
 	REQUIRES           = "Requirement: %s",
 	REP_WITH           = "%s with %s",
 	EVENT_ZONES        = "Zones: %s",
@@ -135,6 +136,8 @@ local EN = {
 	PLACE_ZONE         = "Zone",
 	TRADING_POST       = "Trading Post",
 	CAPITALS           = "Capital cities",
+	TALEBOUND_SHOP     = "Talebound shop", -- D-91
+	TALEBOUND_PLACE    = "Talebound · Quillgrave",
 
 	-- Fallback names / Nombres de respaldo
 	ITEM_N             = "Item #%d",

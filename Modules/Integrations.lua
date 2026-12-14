@@ -14,6 +14,7 @@ local Int = {}
 IL.Int = Int
 
 local TRADING_POST = -230 -- pseudo-vendor for the Trading Post / pseudo-vendedor del Puesto comercial
+local TALEBOUND_SHOP = -817 -- D-91: Talebound shop, no NPC in the data / tienda de Relatos, sin PNJ en los datos
 
 ---------------------------------------------------------------------------
 -- NPCs, world objects and quests / NPC, objetos del mundo y misiones
@@ -24,6 +25,7 @@ local TRADING_POST = -230 -- pseudo-vendor for the Trading Post / pseudo-vendedo
 -- secreto no se compara ni se guarda: se muestra "NPC #id" y se reintenta después.
 function Int:GetNPCName(npc)
 	if npc == TRADING_POST then return L.TRADING_POST end
+	if npc == TALEBOUND_SHOP then return L.TALEBOUND_SHOP end
 	local cache = ItemLensDB.npcNames
 	if cache[npc] then return cache[npc] end
 	local ok, name = pcall(function()
@@ -124,6 +126,7 @@ end
 
 function Int:GetZoneName(mapID, npc)
 	if npc == TRADING_POST then return L.CAPITALS end
+	if npc == TALEBOUND_SHOP then return L.TALEBOUND_PLACE end
 	if not mapID then return "" end
 	local info = C_Map.GetMapInfo(mapID)
 	return info and info.name or L.MAP_N:format(mapID)

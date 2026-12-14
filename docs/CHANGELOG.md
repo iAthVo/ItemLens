@@ -9,6 +9,28 @@ Dos números de versión (D-48):
 Desde 12.1.0.1 cada entrada lleva las dos: `[pública] · build interna`. Las anteriores solo
 tienen la build interna.
 
+## [12.1.7.3] · build 15.1.2 — 2026-12-11
+
+**Z** (menor): objetos del parche 12.1.7 con **AllTheThings 5.5.5**, objetos de misión y la
+**tienda de Relatos**. 311 pruebas.
+
+### Nuevo
+- **356 objetos más con su origen**, casi todos del 12.1.7: 263 de **Relatos** (equipo y
+  recompensas), 22 del regalo del Festival de Invierno 2026 y 53 que sueltan o venden PNJ.
+- **Objetos de misión**: 4,856 objetos que no tenían ningún origen ahora dicen en qué misión
+  se usan o se reciben, con la etiqueta *Durante la misión*, su zona y su pin en el mapa.
+- **Tienda de Relatos**: 122 objetos que se compran con *plata vinculada* ahora salen como canje
+  en la *Tienda de Relatos* (Relatos · Tumbapluma), igual que el Puesto comercial.
+- **Conjuntos** (ensembles) que vende un PNJ ahora salen como canje: 1,917 canjes más, con
+  monedas de Midnight como las de las profundidades y la plata vinculada.
+- 927 vendedores (+18) y 32,045 canjes.
+
+### Cambiado
+- Los nombres de objetos del mundo (cofres, tesoros) usan la traducción de México cuando existe,
+  por ejemplo *Cofre de curador* y *Llave inglesa rúnica*.
+- Objetos que AllTheThings dejó de marcar como recompensa de misión ahora salen como
+  *Durante la misión*. Solo 3 objetos se quedan sin origen.
+
 ## [12.1.7.2] · build 15.1.1 — 2026-12-11
 
 **Z** (menor): los **120 logros nuevos del parche 12.1.7** y sus guías. 301 pruebas.

@@ -84,10 +84,16 @@ end
 -- Recorrido
 ---------------------------------------------------------------------------
 -- MountMod = manuscritos de dracoequitación: su __id es el itemID (v8.0.0)
-local ITEM_KINDS = { Item = true, Toy = true, Heirloom = true, MountMod = true }
+-- Ensemble (D-91): ATT keys appearance ensembles by their item (en(268452) = the item you buy).
+-- Ensemble (D-91): ATT identifica los conjuntos por su objeto (en(268452) = el objeto que compras).
+local ITEM_KINDS = { Item = true, Toy = true, Heirloom = true, MountMod = true, Ensemble = true }
 -- Encabezado "Trading Post" de ATT. Se guarda como pseudo-vendedor con ID -230
 -- (no tiene NPC ni coordenadas fijas; está en las capitales).
 TRADING_POST = -230
+-- D-91: shops without an NPC in ATT, kept as pseudo-vendors with the header's ID.
+-- D-91: tiendas sin PNJ en ATT, guardadas como pseudo-vendedores con el ID del encabezado.
+--   -230 Trading Post / Puesto comercial · -817 Talebound shop / tienda de Relatos (plata vinculada)
+PSEUDO_VENDORS = { [TRADING_POST] = true, [-817] = true }
 
 -- ATT usa a veces itemID.modID (183888.003): se normaliza al itemID entero.
 local function itemIDOf(node)
@@ -137,6 +143,9 @@ local function markFaction(t, id, f)
 end
 local uses, seenUse, objectIDs = {}, {}, {}
 local sources, seenSrc, zoneOf, catOf = {}, {}, {}, {}
+-- D-90: quest items (qis) → { questID, map, x, y } of the first quest that uses them.
+-- D-90: objetos de misión (qis) → { misión, mapa, x, y } de la primera misión que los usa.
+local questItems = {}
 local collections = { mm = {}, cq = {}, cs = {}, toy = {} } -- v8.0.0 · toy (D-75)
 unlockNoItem = {} -- diagnóstico: desbloqueos sin objeto, por clase
 glyphCandidates, glyphSample = {}, {} -- diagnóstico: glifos de Inscripción por clase
@@ -186,7 +195,7 @@ local function walkInner(node, ctx)
 			if p[1] == "n" and type(p[2]) == "number" then fieldNpc = p[2]; break end
 		end
 	end
-	local isTradingPost = kind == "CustomHeader" and node.__id == TRADING_POST
+	local isTradingPost = kind == "CustomHeader" and PSEUDO_VENDORS[node.__id] == true
 	local tag = kind == "CustomHeader" and TAGS[node.__id]
 
 	-- Origen (v7.0.0): el nodo "fuente" más cercano (jefe, NPC, misión, logro, objeto, profesión)
@@ -254,9 +263,16 @@ local function walkInner(node, ctx)
 				c.srcChain = ctx.hdrChain or false -- headers above the quest / encabezados sobre la misión
 			end
 		end
+		if kind == "Quest" and validId and type(node.qis) == "table" and (not wantExp or (expOf(c) and wantExp[expOf(c)])) then
+			for _i, iid in ipairs(node.qis) do
+				if type(iid) == "number" and not questItems["i" .. iid] then
+					questItems["i" .. iid] = { math.floor(node.__id), c.srcM, c.srcX, c.srcY }
+				end
+			end
+		end
 		if kind == "Instance" and validId then c.inst = node.__id end
 		if kind == "Difficulty" and validId then c.diff = node.__id end
-		if isTradingPost then c.npc = TRADING_POST; c.npcM, c.npcX, c.npcY = nil, nil, nil end
+		if isTradingPost then c.npc = node.__id; c.npcM, c.npcX, c.npcY = nil, nil, nil end
 		if fieldNpc and not ctx.npc then
 			c.npc = fieldNpc
 			local m, x, y = firstCoord(node.coords)
@@ -631,6 +647,18 @@ end
 --   2. la categoría de ATT         →  {"g", código, encabezado}
 local rewardItems = {}
 for _k, list in pairs(offers) do for _i, o in ipairs(list) do rewardItems["i" .. o[2]] = true end end
+-- 0. D-90: quest items (used or received during a quest), flag "u" in the quest entry.
+--    D-90: objetos de misión (se usan o se reciben durante la misión), marca "u" en la entrada.
+stats.extra.questItem = 0
+-- Only items with nothing else, not even a zone or category (common vendor goods also show up in qis).
+-- Solo objetos sin nada más, ni zona ni categoría (los artículos de vendedor también salen en qis).
+for key, q in pairs(questItems) do
+	if not sources[key] and not rewardItems[key] and not zoneOf[key] and not catOf[key] then
+		sources[key] = { { "q", q[1], q[2], q[3], q[4], "u" } }
+		stats.sources = stats.sources + 1
+		stats.extra.questItem = stats.extra.questItem + 1
+	end
+end
 for key, map in pairs(zoneOf) do
 	if not sources[key] and not rewardItems[key] then
 		sources[key] = { { "z", map } }
@@ -795,20 +823,25 @@ do
 end
 
 ---------------------------------------------------------------------------
--- Nombres de objetos del mundo (LocalizationDB.ObjectNames): mx > es > inglés.
+-- Nombres de objetos del mundo (ObjectNames) y de encabezados: mx > es > inglés.
 -- Se leen como texto; no se ejecuta el archivo.
+-- ATT 5.5.3+ (D-89): inglés en db/Standard/NameDB.lua y cada idioma en db/Standard/Locales/<locale>.lua.
+-- Antes todo estaba en LocalizationDB.lua, con un bloque por idioma; se sigue leyendo si no hay Locales.
 ---------------------------------------------------------------------------
 local objects, headers, objectsES, headersES = {}, {}, {}, {}
 do
-	local fh = io.open(attRoot .. "\\db\\Standard\\LocalizationDB.lua", "rb")
-	local lines = {}
-	if fh then
-		for line in fh:lines() do lines[#lines + 1] = line end
-		fh:close()
+	local function readLines(path)
+		local fh = io.open(path, "rb")
+		local lines = {}
+		if fh then
+			for line in fh:lines() do lines[#lines + 1] = line end
+			fh:close()
+		end
+		return lines
 	end
 	-- markers: líneas que abren el bloque. Valores aceptados: "texto" o una constante global
 	-- de WoW (RAID_BOSSES…), que se guarda como "=NOMBRE" y ItemLens resuelve en el juego.
-	local function parse(from, to, into, markers, allowGlobals)
+	local function parse(lines, from, to, into, markers, allowGlobals)
 		local inBlock = false
 		for i = from, to do
 			local line = lines[i]
@@ -823,7 +856,13 @@ do
 					if id then into[tonumber(id)] = name
 					elseif allowGlobals then
 						local gid, global = line:match('^%s*%[(%-?%d+)%]%s*=%s*([A-Z][A-Z0-9_]+),?%s*$')
-						if gid then into[tonumber(gid)] = "=" .. global end
+						if gid then into[tonumber(gid)] = "=" .. global
+						else
+							-- ATT 5.5.3 (D-89): CONSTANT or "text" → the text (the constant may not exist).
+							-- ATT 5.5.3 (D-89): CONSTANTE or "texto" → el texto (la constante puede no existir).
+							local fid, text = line:match('^%s*%[(%-?%d+)%]%s*=%s*[A-Z][A-Z0-9_]+%s+or%s+"(.-)",?%s*$')
+							if fid then into[tonumber(fid)] = text end
+						end
 					end
 				end
 			end
@@ -831,22 +870,43 @@ do
 	end
 	local OBJ = { "localize(ObjectNames, {", "local ObjectNames = {" }
 	local HDR = { "localize(L.HEADER_NAMES, {" }
-	local esStart, mxStart, mxEnd
-	for i, line in ipairs(lines) do
-		if line:find('simplifiedLocale == "es"', 1, true) then esStart = i
-		elseif line:find('sub(3,4):lower() == "mx"', 1, true) then mxStart = i
-		elseif mxStart and not mxEnd and i > mxStart and line:match("^if ") then mxEnd = i - 1 end
-	end
-	-- El bloque base termina donde empieza el primer idioma (de)
-	local firstLocale
-	for i, line in ipairs(lines) do
-		if line:find("simplifiedLocale = GetLocale", 1, true) then firstLocale = i break end
-	end
-	local baseEnd = (firstLocale or esStart or #lines) - 1
+	local dbDir = attRoot .. "\\db\\Standard\\"
 	local base, es, mx = {}, {}, {}
-	parse(1, baseEnd, base, OBJ)
-	if esStart then parse(esStart, (mxStart or #lines) - 1, es, OBJ) end
-	if mxStart then parse(mxStart, mxEnd or #lines, mx, OBJ) end
+	local hb, he, hm = {}, {}, {}
+	local esLines = readLines(dbDir .. "Locales\\esES.lua")
+	if #esLines > 0 then
+		-- ATT 5.5.3+: un archivo por idioma / one file per locale
+		local nameLines = readLines(dbDir .. "NameDB.lua")
+		local mxLines = readLines(dbDir .. "Locales\\esMX.lua")
+		parse(nameLines, 1, #nameLines, base, OBJ)
+		parse(esLines, 1, #esLines, es, OBJ)
+		parse(mxLines, 1, #mxLines, mx, OBJ)
+		parse(nameLines, 1, #nameLines, hb, HDR, true)
+		parse(esLines, 1, #esLines, he, HDR, true)
+		parse(mxLines, 1, #mxLines, hm, HDR, true)
+	else
+		-- Antes de 5.5.3: todo en LocalizationDB.lua / before 5.5.3: everything in LocalizationDB.lua
+		local lines = readLines(dbDir .. "LocalizationDB.lua")
+		local esStart, mxStart, mxEnd
+		for i, line in ipairs(lines) do
+			if line:find('simplifiedLocale == "es"', 1, true) then esStart = i
+			elseif line:find('sub(3,4):lower() == "mx"', 1, true) then mxStart = i
+			elseif mxStart and not mxEnd and i > mxStart and line:match("^if ") then mxEnd = i - 1 end
+		end
+		-- El bloque base termina donde empieza el primer idioma (de)
+		local firstLocale
+		for i, line in ipairs(lines) do
+			if line:find("simplifiedLocale = GetLocale", 1, true) then firstLocale = i break end
+		end
+		local baseEnd = (firstLocale or esStart or #lines) - 1
+		parse(lines, 1, baseEnd, base, OBJ)
+		if esStart then parse(lines, esStart, (mxStart or #lines) - 1, es, OBJ) end
+		if mxStart then parse(lines, mxStart, mxEnd or #lines, mx, OBJ) end
+		parse(lines, 1, baseEnd, hb, HDR, true)
+		if esStart then parse(lines, esStart, (mxStart or #lines) - 1, he, HDR, true) end
+		if mxStart then parse(lines, mxStart, mxEnd or #lines, hm, HDR, true) end
+	end
+	if not next(base) then io.stderr:write("OJO: no se encontraron nombres de objetos (¿cambió el formato de ATT?)\n") end
 	-- v14.0.0 (bilingüe): inglés como base; el español (mx > es) aparte, solo si es distinto.
 	-- Si el inglés falta, el español ocupa la base para no perder el nombre.
 	for id in pairs(objectIDs) do
@@ -855,10 +915,10 @@ do
 		if spa and spa ~= objects[id] then objectsES[id] = spa end
 	end
 	-- Nombres de encabezado (v7.1.0): constantes globales como "=NOMBRE" (el juego ya las traduce)
-	local hb, he, hm = {}, {}, {}
-	parse(1, baseEnd, hb, HDR, true)
-	if esStart then parse(esStart, (mxStart or #lines) - 1, he, HDR, true) end
-	if mxStart then parse(mxStart, mxEnd or #lines, hm, HDR, true) end
+	-- Spanish names ATT does not have yet: the game's own (Blizzard API, achievement category).
+	-- Nombres en español que ATT todavía no trae: los del propio juego (API de Blizzard, categoría de logros).
+	local HEADER_ES_FIX = { [-801] = "Relatos" } -- D-89: Talebound (categoría 15625)
+	for id, name in pairs(HEADER_ES_FIX) do if not (hm[id] or he[id]) then hm[id] = name end end
 	for id in pairs(usedHeaders) do
 		local spa = hm[id] or he[id]
 		headers[id] = hb[id] or spa
@@ -1141,6 +1201,7 @@ local nHdr, nHdrNamed = 0, 0
 for id in pairs(usedHeaders) do nHdr = nHdr + 1; if headers[id] then nHdrNamed = nHdrNamed + 1 end end
 print(string.format("  señales v7.1.0:   providers %d · contenedor %d · crs %d · profesión %d · instancia %d · zona %d · categoría %d",
 	e.providers, e.container, e.crs, e.skill, e.instance, e.zone, e.category))
+print(string.format("  objetos de misión (D-90): %d sin otro origen", e.questItem or 0))
 print(string.format("  encabezados:      %d usados, %d con nombre", nHdr, nHdrNamed))
 local function cnt(t) local n = 0 for _ in pairs(t) do n = n + 1 end return n end
 local mmGroups, mmNoQuest = {}, 0

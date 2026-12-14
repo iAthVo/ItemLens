@@ -109,6 +109,7 @@ IL.L = {
 	SRC_QUEST          = "Recompensa de misión",
 	SRC_QUEST_WEEKLY   = "Misión semanal",
 	SRC_QUEST_DAILY    = "Misión diaria",
+	SRC_QUEST_ITEM     = "Durante la misión", -- D-90
 	REQUIRES           = "Requisito: %s",
 	REP_WITH           = "%s con %s",
 	EVENT_ZONES        = "Zonas: %s",
@@ -142,6 +143,8 @@ IL.L = {
 	PLACE_FMT          = "%s · %s",
 	TRADING_POST       = "Puesto comercial",
 	CAPITALS           = "Capitales",
+	TALEBOUND_SHOP     = "Tienda de Relatos", -- D-91
+	TALEBOUND_PLACE    = "Relatos · Tumbapluma",
 
 	-- Fallback names / Nombres de respaldo
 	ITEM_N             = "Objeto #%d",
